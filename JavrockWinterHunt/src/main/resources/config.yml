@@ -1,0 +1,274 @@
+# JavrockWinterHunt v1.2.0 Configuration (Paper 1.21.x)
+settings:
+  enabled-worlds:
+    - world
+    - world_terra
+  max-active-nodes-per-world: 25
+  spawn-interval-seconds: 45
+  node-lifetime-seconds: 600
+  spawn-radius-min: 150
+  spawn-radius-max: 4500
+  trigger-radius: 3.2
+  hover-height-offset: 2.2
+  anti-camp-radius: 10.0
+
+anti-farm-and-alt:
+  min-playtime-minutes: 120
+  daily-claim-limit: 20
+  player-claim-cooldown-seconds: 180
+  max-accounts-per-ip-daily: 2
+  soulbound-items: true
+
+visuals:
+  display-material: BLUE_ICE
+  display-scale: 0.85
+  hologram-title: "<gradient:#00D2FF:#FFFFFF>❄ ᴡɪɴᴛᴇʀ ɢɪꜰᴛ ᴏʀʙ ❄</gradient>"
+  hologram-subtitle: "<#AEEFFF>ᴅᴇᴋᴀᴛɪ ᴜɴᴛᴜᴋ ᴍᴇɴᴊᴀᴛᴜʜᴋᴀɴ ʜᴀᴅɪᴀʜ!"
+
+messages:
+  prefix: "<gradient:#0A2472:#00D2FF>❄ ᴡɪɴᴛᴇʀ ʜᴜɴᴛ</gradient> <#555555>» "
+  not-eligible-playtime: "<#FF6B6B>ᴋᴀᴍᴜ ʙᴜᴛᴜʜ ᴍɪɴɪᴍᴀʟ <#FFD166>%minutes% ᴍᴇɴɪᴛ <#FF6B6B>ᴘʟᴀʏᴛɪᴍᴇ ᴜɴᴛᴜᴋ ᴍᴇɴɢᴀᴍʙɪʟ ᴡɪɴᴛᴇʀ ɢɪꜰᴛ!"
+  cooldown-active: "<#FFD166>ᴛᴜɴɢɢᴜ <#00D2FF>%seconds% ᴅᴇᴛɪᴋ <#FFD166>ꜱᴇʙᴇʟᴜᴍ ᴍᴇɴɢᴀᴍʙɪʟ ᴡɪɴᴛᴇʀ ɢɪꜰᴛ ʟᴀɢɪ."
+  daily-limit-reached: "<#FF6B6B>ʙᴀᴛᴀꜱ ᴋʟᴀɪᴍ ʜᴀʀɪᴀɴ ᴡɪɴᴛᴇʀ ɢɪꜰᴛ (<#FFD166>%limit%/ʜᴀʀɪ<#FF6B6B>) ꜱᴜᴅᴀʜ ᴛᴇʀᴄᴀᴘᴀɪ!"
+  ip-limit-reached: "<#FF6B6B>ʙᴀᴛᴀꜱ ᴀᴋᴜɴ ᴘᴇʀ ᴊᴀʀɪɴɢᴀɴ/ɪᴘ ʜᴀʀɪ ɪɴɪ ꜱᴜᴅᴀʜ ᴍᴀᴋꜱɪᴍᴀʟ!"
+  gift-triggered: "<#7AE582>ᴋᴀᴍᴜ ᴍᴇɴᴇᴍᴜᴋᴀɴ <#00D2FF>ᴡɪɴᴛᴇʀ ɢɪꜰᴛ ᴏʀʙ<#7AE582>! ʜᴀᴅɪᴀʜ ᴍᴜꜱɪᴍ ᴅɪɴɢɪɴ ᴛᴇʟᴀʜ ᴊᴀᴛᴜʜ!"
+  soulbound-blocked: "<#FF6B6B>ɪᴛᴇᴍ ᴡɪɴᴛᴇʀ ᴇᴠᴇɴᴛ ʙᴇʀꜱɪꜰᴀᴛ ꜱᴏᴜʟʙᴏᴜɴᴅ ᴅᴀɴ ᴛɪᴅᴀᴋ ʙɪꜱᴀ ᴅɪᴘɪɴᴅᴀʜᴋᴀɴ!"
+  exchange-success: "<#7AE582>ᴘᴇɴᴜᴋᴀʀᴀɴ ʙᴇʀʜᴀꜱɪʟ! ᴋᴀᴍᴜ ᴍᴇɴᴅᴀᴘᴀᴛᴋᴀɴ <#00D2FF>%reward%<#7AE582>."
+  exchange-not-enough: "<#FF6B6B>ɪᴛᴇᴍ ᴡɪɴᴛᴇʀ ᴋᴀᴍᴜ ᴛɪᴅᴀᴋ ᴄᴜᴋᴜᴘ! ʙᴜᴛᴜʜ <#FFD166>%amount%x %required%<#FF6B6B>."
+  exchange-inventory-full: "<#FF6B6B>ɪɴᴠᴇɴᴛᴏʀʏ ᴋᴀᴍᴜ ᴘᴇɴᴜʜ! ᴋᴏꜱᴏɴɢᴋᴀɴ 1 ꜱʟᴏᴛ ᴛᴇʀʟᴇʙɪʜ ᴅᴀʜᴜʟᴜ."
+  unique-found-broadcast:
+    - ""
+    - "<gradient:#FFD166:#00D2FF>✦ ════════════════════════════════════════ ✦</gradient>"
+    - "   <gradient:#FFD166:#FFFFFF>★ 1-ᴏꜰ-1 ᴍʏᴛʜɪᴄ ᴡɪɴᴛᴇʀ ᴀʀᴛɪꜰᴀᴄᴛ ꜰᴏᴜɴᴅ! ★</gradient>"
+    - "   <#AEEFFF>ᴘᴇᴍᴀɪɴ <#FFFFFF>%player% <#AEEFFF>ᴍᴇɴᴇᴍᴜᴋᴀɴ <#FFD166>ʜᴇᴀʀᴛ ᴏꜰ ᴇᴛᴇʀɴᴀʟ ᴡɪɴᴛᴇʀ"
+    - "   <#FF6B6B>ɪᴛᴇᴍ ɪɴɪ ʜᴀɴʏᴀ ᴀᴅᴀ 1 ᴅɪ ꜱᴇʟᴜʀᴜʜ ᴅᴜɴɪᴀ & ᴛɪᴅᴀᴋ ᴀᴋᴀɴ ᴍᴜɴᴄᴜʟ ʟᴀɢɪ!"
+    - "<gradient:#FFD166:#00D2FF>✦ ════════════════════════════════════════ ✦</gradient>"
+    - ""
+  admin-spawned: "<#7AE582>ʙᴇʀʜᴀꜱɪʟ ᴍᴇᴍᴜɴᴄᴜʟᴋᴀɴ ᴡɪɴᴛᴇʀ ɢɪꜰᴛ ᴏʀʙ ᴅɪ ʟᴏᴋᴀꜱɪᴍᴜ."
+  admin-cleared: "<#FFD166>ꜱᴇᴍᴜᴀ ᴡɪɴᴛᴇʀ ɢɪꜰᴛ ᴏʀʙ ᴀᴋᴛɪꜰ ᴛᴇʟᴀʜ ᴅɪʙᴇʀꜱɪʜᴋᴀɴ."
+  admin-reloaded: "<#7AE582>ᴋᴏɴꜰɪɢᴜʀᴀꜱɪ ᴊᴀᴠʀᴏᴄᴋᴡɪɴᴛᴇʀʜᴜɴᴛ ʙᴇʀʜᴀꜱɪʟ ᴅɪᴍᴜᴀᴛ ᴜʟᴀɴɢ."
+  admin-unique-reset: "<#FFD166>ꜱᴛᴀᴛᴜꜱ 1-ᴏꜰ-1 ᴜɴɪǫᴜᴇ ɪᴛᴇᴍ ᴛᴇʟᴀʜ ᴅɪ-ʀᴇꜱᴇᴛ! ɪᴛᴇᴍ ʙɪꜱᴀ ᴅɪᴛᴇᴍᴜᴋᴀɴ ʟᴀɢɪ ᴅɪ ᴡᴏʀʟᴅ."
+
+# ==============================================================
+# ITEM TERLANGKA 1-OF-1 DI SELURUH WORLD (CUMA ADA 1 PER WORLD/SERVER)
+# ==============================================================
+one-of-one-unique:
+  enabled: true
+  reward-id: heart_of_eternal_winter
+  # Peluang muncul sangat kecil (contoh: 0.002 = 0.2% atau 1 banding 500 orb).
+  # Begitu 1 pemain mendapatkannya, item ini TERKUNCI PERMANEN di hunt-data.yml & tidak pernah drop lagi!
+  drop-chance-percent: 0.25
+  material: END_CRYSTAL
+  custom-model-data: 9999
+  name: "<gradient:#FFD166:#00D2FF>✦ ʜᴇᴀʀᴛ ᴏꜰ ᴇᴛᴇʀɴᴀʟ ᴡɪɴᴛᴇʀ [1/1] ✦</gradient>"
+  lore:
+    - "<#FFD166>★ ᴀʀᴛɪꜰᴀᴋ ᴍʏᴛʜɪᴄ ᴛᴜɴɢɢᴀʟ (1 ᴅɪ ꜱᴇʟᴜʀᴜʜ ᴡᴏʀʟᴅ) ★"
+    - "<#AEEFFF>ᴘᴇᴍɪʟɪᴋ ᴘᴇʀᴛᴀᴍᴀ: <#FFFFFF>%finder%"
+    - "<#AEEFFF>ᴅɪᴛᴇᴍᴜᴋᴀɴ ᴘᴀᴅᴀ: <#FFFFFF>%date%"
+    - ""
+    - "<#7AE582>ᴛᴜᴋᴀʀᴋᴀɴ 1x ɪᴛᴇᴍ ɪɴɪ ᴅɪ /ᴡɪɴᴛᴇʀꜱʜᴏᴘ"
+    - "<#7AE582>ᴜɴᴛᴜᴋ ᴍᴇɴᴅᴀᴘᴀᴛᴋᴀɴ ʜᴀᴅɪᴀʜ ʀᴀʀᴇ ᴇᴋꜱᴋʟᴜꜱɪꜰ!"
+    - "<#FF6B6B>✦ ꜱᴏᴜʟʙᴏᴜɴᴅ • ᴛɪᴅᴀᴋ ᴀᴅᴀ ᴅᴜᴘʟɪᴋᴀᴛ ᴅɪ ᴡᴏʀʟᴅ"
+  glow: true
+
+# Item-item winter reguler yang jatuh dari Floating Winter Gift Orb
+rewards:
+  frost_shard:
+    chance: 40
+    material: AMETHYST_SHARD
+    amount: 2
+    name: "<gradient:#00D2FF:#E0F7FA>❄ ꜰʀᴏꜱᴛ ꜱʜᴀʀᴅ ᴛᴏᴋᴇɴ</gradient>"
+    lore:
+      - "<#AEEFFF>ᴘᴇᴄᴀʜᴀɴ ᴋʀɪꜱᴛᴀʟ ᴍᴜꜱɪᴍ ᴅɪɴɢɪɴ ᴊᴀᴠʀᴏᴄᴋ."
+      - "<#FFD166>ɢᴜɴᴀᴋᴀɴ /ᴡɪɴᴛᴇʀꜱʜᴏᴘ ᴜɴᴛᴜᴋ ᴍᴇɴᴜᴋᴀʀ!"
+      - "<#FF6B6B>✦ ꜱᴏᴜʟʙᴏᴜɴᴅ ɪᴛᴇᴍ"
+    glow: true
+  glacier_cookie:
+    chance: 25
+    material: COOKIE
+    amount: 3
+    name: "<gradient:#4FC3F7:#FFFFFF>🍪 ɢʟᴀᴄɪᴇʀ ꜱᴜɢᴀʀ ᴄᴏᴏᴋɪᴇ</gradient>"
+    lore:
+      - "<#AEEFFF>ᴋᴜᴇ ᴍᴀɴɪꜱ ʙᴇʀʟᴀᴘɪꜱ ᴇꜱ ʏᴀɴɢ ᴍᴇɴɢʜᴀɴɢᴀᴛᴋᴀɴ."
+      - "<#FFD166>ɢᴜɴᴀᴋᴀɴ /ᴡɪɴᴛᴇʀꜱʜᴏᴘ ᴜɴᴛᴜᴋ ᴍᴇɴᴜᴋᴀʀ!"
+      - "<#FF6B6B>✦ ꜱᴏᴜʟʙᴏᴜɴᴅ ɪᴛᴇᴍ"
+    glow: true
+  snow_globe_core:
+    chance: 20
+    material: HEART_OF_THE_SEA
+    amount: 1
+    name: "<gradient:#0A2472:#00D2FF>🔮 ꜱɴᴏᴡ ɢʟᴏʙᴇ ᴄᴏʀᴇ</gradient>"
+    lore:
+      - "<#AEEFFF>ɪɴᴛɪ ʙᴏʟᴀ ꜱᴀʟᴊᴜ ʟᴀɴɢᴋᴀ ᴅᴀʀɪ ᴡᴏʀʟᴅ ᴛᴇʀʀᴀ."
+      - "<#FFD166>ɢᴜɴᴀᴋᴀɴ /ᴡɪɴᴛᴇʀꜱʜᴏᴘ ᴜɴᴛᴜᴋ ᴍᴇɴᴜᴋᴀʀ!"
+      - "<#FF6B6B>✦ ꜱᴏᴜʟʙᴏᴜɴᴅ ɪᴛᴇᴍ"
+    glow: true
+  winter_star_key:
+    chance: 10
+    material: NETHER_STAR
+    amount: 1
+    name: "<gradient:#FFD166:#00D2FF>★ ᴡɪɴᴛᴇʀ ꜱᴛᴀʀ ᴋᴇʏ</gradient>"
+    lore:
+      - "<#AEEFFF>ᴋᴜɴᴄɪ ᴇᴋꜱᴋʟᴜꜱɪꜰ ᴡɪɴᴛᴇʀ ᴄʀᴀᴛᴇ!"
+      - "<#FFD166>ɢᴜɴᴀᴋᴀɴ /ᴡɪɴᴛᴇʀꜱʜᴏᴘ ᴜɴᴛᴜᴋ ᴍᴇɴᴜᴋᴀʀ!"
+      - "<#FF6B6B>✦ ꜱᴏᴜʟʙᴏᴜɴᴅ ɪᴛᴇᴍ"
+    glow: true
+  boreas_frost_crown:
+    chance: 5
+    material: CARVED_PUMPKIN
+    amount: 1
+    custom-model-data: 2026
+    name: "<gradient:#00D2FF:#FFFFFF>👑 ᴄʀᴏᴡɴ ᴏꜰ ᴘᴇʀᴍᴀꜰʀᴏꜱᴛ</gradient>"
+    lore:
+      - "<#AEEFFF>ᴋᴏꜱᴍᴇᴛɪᴋ ʟᴀɴɢᴋᴀ ᴇᴠᴇɴᴛ ᴡɪɴᴛᴇʀ."
+      - "<#FF6B6B>✦ ꜱᴏᴜʟʙᴏᴜɴᴅ ɪᴛᴇᴍ"
+    glow: true
+
+# ==============================================================
+# PENGATURAN GUI PERTUKARAN ITEM -> ITEM / COMMAND (/wintershop)
+# ==============================================================
+exchange-gui:
+  title: "<gradient:#0A2472:#00D2FF>❄ ᴡɪɴᴛᴇʀ ᴇxᴄʜᴀɴɢᴇ ꜱʜᴏᴘ ❄</gradient>"
+  rows: 4
+  filler-material: LIGHT_BLUE_STAINED_GLASS_PANE
+  filler-name: " "
+  trades:
+    trade_points_500:
+      slot: 10
+      cost-reward-id: frost_shard
+      cost-amount: 5
+      display-material: SUNFLOWER
+      display-name: "<gradient:#FFD166:#FFF3B0>✦ 500 ᴘʟᴀʏᴇʀᴘᴏɪɴᴛꜱ ✦</gradient>"
+      display-lore:
+        - "<#AEEFFF>ᴛᴜᴋᴀʀᴋᴀɴ ꜰʀᴏꜱᴛ ꜱʜᴀʀᴅ ᴍᴇɴᴊᴀᴅɪ ᴘᴏɪɴ!"
+        - ""
+        - "<#FFD166>ʙɪᴀʏᴀ: <#FFFFFF>5x ❄ ꜰʀᴏꜱᴛ ꜱʜᴀʀᴅ ᴛᴏᴋᴇɴ"
+        - "<#7AE582>ʜᴀᴅɪᴀʜ: <#FFFFFF>+500 ᴘʟᴀʏᴇʀᴘᴏɪɴᴛꜱ"
+        - ""
+        - "<#00D2FF>▶ ᴋʟɪᴋ ᴜɴᴛᴜᴋ ᴍᴇɴᴜᴋᴀʀ"
+      glow: true
+      commands:
+        - "points give %player% 500"
+      give-items: []
+
+    trade_diamond_pack:
+      slot: 12
+      cost-reward-id: glacier_cookie
+      cost-amount: 6
+      display-material: DIAMOND
+      display-name: "<gradient:#00D2FF:#FFFFFF>💎 16x ᴅɪᴀᴍᴏɴᴅ ᴘᴀᴄᴋ</gradient>"
+      display-lore:
+        - "<#AEEFFF>ᴛᴜᴋᴀʀᴋᴀɴ ᴋᴜᴇ ɢʟᴀᴄɪᴇʀ ᴅᴇɴɢᴀɴ ᴅɪᴀᴍᴏɴᴅ!"
+        - ""
+        - "<#FFD166>ʙɪᴀʏᴀ: <#FFFFFF>6x 🍪 ɢʟᴀᴄɪᴇʀ ꜱᴜɢᴀʀ ᴄᴏᴏᴋɪᴇ"
+        - "<#7AE582>ʜᴀᴅɪᴀʜ: <#FFFFFF>16x ᴅɪᴀᴍᴏɴᴅ"
+        - ""
+        - "<#00D2FF>▶ ᴋʟɪᴋ ᴜɴᴛᴜᴋ ᴍᴇɴᴜᴋᴀʀ"
+      glow: false
+      commands: []
+      give-items:
+        - material: DIAMOND
+          amount: 16
+          name: "<#00D2FF>ᴅɪᴀᴍᴏɴᴅ ᴏꜰ ᴡɪɴᴛᴇʀ"
+          lore:
+            - "<#AEEFFF>ʜᴀꜱɪʟ ᴘᴇɴᴜᴋᴀʀᴀɴ ᴇᴠᴇɴᴛ ᴡɪɴᴛᴇʀ."
+          glow: false
+          soulbound: false
+
+    trade_frost_sword:
+      slot: 14
+      cost-reward-id: snow_globe_core
+      cost-amount: 3
+      display-material: NETHERITE_SWORD
+      display-name: "<gradient:#00D2FF:#7AE582>⚔ ɢʟᴀᴄɪᴇʀ ʙʟᴀᴅᴇ (ɪᴛᴇᴍ + ʙᴜꜰꜰ)</gradient>"
+      display-lore:
+        - "<#AEEFFF>ᴘᴇᴅᴀɴɢ ᴇꜱ ʙᴇʀᴋᴇᴋᴜᴀᴛᴀɴ ᴛɪɴɢɢɪ!"
+        - ""
+        - "<#FFD166>ʙɪᴀʏᴀ: <#FFFFFF>3x 🔮 ꜱɴᴏᴡ ɢʟᴏʙᴇ ᴄᴏʀᴇ"
+        - "<#7AE582>ʜᴀᴅɪᴀʜ: <#FFFFFF>1x ɢʟᴀᴄɪᴇʀ ʙʟᴀᴅᴇ + ᴇꜰᴇᴋ ꜱᴘᴇᴇᴅ"
+        - ""
+        - "<#00D2FF>▶ ᴋʟɪᴋ ᴜɴᴛᴜᴋ ᴍᴇɴᴜᴋᴀʀ"
+      glow: true
+      commands:
+        - "effect give %player% minecraft:speed 300 1"
+      give-items:
+        - material: NETHERITE_SWORD
+          amount: 1
+          name: "<gradient:#00D2FF:#FFFFFF>⚔ ɢʟᴀᴄɪᴇʀ ʙʟᴀᴅᴇ</gradient>"
+          lore:
+            - "<#AEEFFF>ᴛᴇᴍᴘᴀᴀɴ ᴇꜱ ᴀʙᴀᴅɪ ᴊᴀᴠʀᴏᴄᴋ."
+          enchants:
+            - "SHARPNESS:5"
+            - "UNBREAKING:3"
+            - "MENDING:1"
+          glow: true
+          soulbound: false
+
+    trade_winter_rank_or_tag:
+      slot: 16
+      cost-reward-id: winter_star_key
+      cost-amount: 2
+      display-material: NAME_TAG
+      display-name: "<gradient:#FFD166:#00D2FF>🏷 ᴛᴀɢ / ᴘᴇʀᴍɪꜱꜱɪᴏɴ ᴡɪɴᴛᴇʀ</gradient>"
+      display-lore:
+        - "<#AEEFFF>ᴛᴜᴋᴀʀᴋᴀɴ ᴡɪɴᴛᴇʀ ꜱᴛᴀʀ ᴋᴇʏ ᴜɴᴛᴜᴋ ʜᴀᴅɪᴀʜ ꜱᴘᴇꜱɪᴀʟ!"
+        - ""
+        - "<#FFD166>ʙɪᴀʏᴀ: <#FFFFFF>2x ★ ᴡɪɴᴛᴇʀ ꜱᴛᴀʀ ᴋᴇʏ"
+        - "<#7AE582>ʜᴀᴅɪᴀʜ: <#FFFFFF>ᴜɴʟᴏᴄᴋ ᴛᴀɢ ᴡɪɴᴛᴇʀ + 1000 ᴘᴏɪɴᴛꜱ"
+        - ""
+        - "<#00D2FF>▶ ᴋʟɪᴋ ᴜɴᴛᴜᴋ ᴍᴇɴᴜᴋᴀʀ"
+      glow: true
+      commands:
+        - "lp user %player% permission set javrocktags.tag.winter true"
+        - "points give %player% 1000"
+      give-items: []
+
+    # ==============================================================
+    # PENUKARAN KHUSUS ITEM 1-OF-1 TERLANGKA -> HADIAH RARE EKSKLUSIF
+    # ==============================================================
+    trade_one_of_one_rare:
+      slot: 31
+      cost-reward-id: heart_of_eternal_winter
+      cost-amount: 1
+      display-material: NETHER_STAR
+      display-name: "<gradient:#FFD166:#00D2FF>👑 ᴇxᴄʟᴜꜱɪᴠᴇ 1/1 ʀᴀʀᴇ ʙᴜɴᴅʟᴇ 👑</gradient>"
+      display-lore:
+        - "<#FFD166>★ ᴘᴇɴᴜᴋᴀʀᴀɴ ᴀʀᴛɪꜰᴀᴋ ᴛᴜɴɢɢᴀʟ ᴅɪ ᴡᴏʀʟᴅ ★"
+        - "<#AEEFFF>ᴛᴜᴋᴀʀᴋᴀɴ 1x ʜᴇᴀʀᴛ ᴏꜰ ᴇᴛᴇʀɴᴀʟ ᴡɪɴᴛᴇʀ [1/1]"
+        - ""
+        - "<#FFD166>ʙɪᴀʏᴀ: <#FFFFFF>1x ✦ ʜᴇᴀʀᴛ ᴏꜰ ᴇᴛᴇʀɴᴀʟ ᴡɪɴᴛᴇʀ [1/1]"
+        - "<#7AE582>ʜᴀᴅɪᴀʜ ʀᴀʀᴇ:"
+        - "  <#FFFFFF>• 1x ᴇᴛᴇʀɴᴀʟ ꜰʀᴏꜱᴛ ᴄʀᴏᴡɴ (ʀᴀʀᴇ ᴄᴏꜱᴍᴇᴛɪᴄ)"
+        - "  <#FFFFFF>• 1x ꜱᴏᴠᴇʀᴇɪɢɴ ɢʟᴀᴄɪᴇʀ ᴍᴀᴄᴇ (ʀᴀʀᴇ ᴡᴇᴀᴘᴏɴ)"
+        - "  <#FFFFFF>• 5,000 ᴘʟᴀʏᴇʀᴘᴏɪɴᴛꜱ + ᴛᴀɢ ᴍʏᴛʜɪᴄ ᴡɪɴᴛᴇʀ"
+        - ""
+        - "<#00D2FF>▶ ᴋʟɪᴋ ᴜɴᴛᴜᴋ ᴍᴇɴᴜᴋᴀʀ ʜᴀᴅɪᴀʜ ʀᴀʀᴇ"
+      glow: true
+      commands:
+        - "points give %player% 5000"
+        - "lp user %player% permission set javrocktags.tag.mythicwinter true"
+        - "broadcast <gradient:#FFD166:#00D2FF>★ ᴡɪɴᴛᴇʀ ʀᴀʀᴇ ᴇxᴄʜᴀɴɢᴇ ★</gradient> <#FFFFFF>%player% <#AEEFFF>ᴍᴇɴᴜᴋᴀʀᴋᴀɴ ᴀʀᴛɪꜰᴀᴋ <#FFD166>1/1 ʜᴇᴀʀᴛ ᴏꜰ ᴇᴛᴇʀɴᴀʟ ᴡɪɴᴛᴇʀ <#AEEFFF>ᴍᴇɴᴊᴀᴅɪ ʜᴀᴅɪᴀʜ ʀᴀʀᴇ!"
+      give-items:
+        - material: CARVED_PUMPKIN
+          amount: 1
+          custom-model-data: 3001
+          name: "<gradient:#FFD166:#00D2FF>👑 ᴇᴛᴇʀɴᴀʟ ꜰʀᴏꜱᴛ ꜱᴏᴠᴇʀᴇɪɢɴ ᴄʀᴏᴡɴ [ʀᴀʀᴇ]</gradient>"
+          lore:
+            - "<#FFD166>★ ᴋᴏꜱᴍᴇᴛɪᴋ ʀᴀʀᴇ ᴛᴜɴɢɢᴀʟ ᴇᴠᴇɴᴛ ᴡɪɴᴛᴇʀ ★"
+            - "<#AEEFFF>ᴅɪᴘᴇʀᴏʟᴇʜ ᴅᴀʀɪ ᴘᴇɴᴜᴋᴀʀᴀɴ 1/1 ᴀʀᴛɪꜰᴀᴋ."
+          glow: true
+          soulbound: false
+        - material: MACE
+          amount: 1
+          name: "<gradient:#00D2FF:#FFFFFF>🔨 ꜱᴏᴠᴇʀᴇɪɢɴ ɢʟᴀᴄɪᴇʀ ᴍᴀᴄᴇ [ʀᴀʀᴇ]</gradient>"
+          lore:
+            - "<#FFD166>★ ꜱᴇɴᴊᴀᴛᴀ ʀᴀʀᴇ ᴛᴜɴɢɢᴀʟ ᴇᴠᴇɴᴛ ᴡɪɴᴛᴇʀ ★"
+            - "<#AEEFFF>ᴋᴇᴋᴜᴀᴛᴀɴ ʙᴀᴅᴀɪ ᴇꜱ ᴀʙᴀᴅɪ."
+          enchants:
+            - "DENSITY:5"
+            - "BREACH:4"
+            - "WIND_BURST:3"
+            - "UNBREAKING:3"
+            - "MENDING:1"
+          glow: true
+          soulbound: false

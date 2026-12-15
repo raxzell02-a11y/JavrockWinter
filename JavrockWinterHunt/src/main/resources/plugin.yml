@@ -1,0 +1,15 @@
+name: JavrockWinterHunt
+version: '${project.version}'
+main: id.my.javrocksmp.winterhunt.JavrockWinterHunt
+api-version: '1.21'
+authors: [JavRockUniverse]
+description: Winter Floating Gift Hunt with 1-of-1 Global Unique Mythic Drop & Exchange Shop.
+commands:
+  winterhunt:
+    description: Main command for Winter Gift Hunt & Exchange Shop
+    usage: /winterhunt <shop|stats|unique|spawn|clear|resetunique|reload>
+    aliases: [whunt, wintergift, wintershop]
+permissions:
+  winterhunt.admin:
+    description: Allows managing Winter Gift Hunt nodes and 1-of-1 unique state
+    default: op
