@@ -110,7 +110,7 @@ public final class JavrockWinterHunt extends JavaPlugin implements Listener, Com
 
         startAnimationAndProximityTask();
         startSpawnerTask();
-        getLogger().info("JavrockWinterHunt v1.2.0 enabled with 1-of-1 Global Unique Mythic Drop!");
+        getLogger().info("JavrockWinterHunt v1.2.3 enabled with 1-of-1 Global Unique Mythic Drop & /winterhunt give!");
     }
 
     @Override
@@ -897,6 +897,40 @@ public final class JavrockWinterHunt extends JavaPlugin implements Listener, Com
                 clearAllNodes();
                 sender.sendMessage(mm.deserialize(prefix + getConfig().getString("messages.admin-cleared", "")));
             }
+            case "give" -> {
+                if (args.length < 3) {
+                    sender.sendMessage(mm.deserialize(prefix + "<#FFD166>ɢᴜɴᴀᴋᴀɴ: /winterhunt give <player> <reward_id> [jumlah]"));
+                    return true;
+                }
+                Player target = Bukkit.getPlayerExact(args[1]);
+                if (target == null) {
+                    sender.sendMessage(mm.deserialize(prefix + "<#FF6B6B>ᴘᴇᴍᴀɪɴ <#FFFFFF>" + args[1] + " <#FF6B6B>ᴛɪᴅᴀᴋ ᴅɪᴛᴇᴍᴜᴋᴀɴ / ᴏꜰꜰʟɪɴᴇ."));
+                    return true;
+                }
+                String rewardId = args[2];
+                int amount = 1;
+                if (args.length >= 4) {
+                    try {
+                        amount = Math.max(1, Integer.parseInt(args[3]));
+                    } catch (NumberFormatException e) {
+                        sender.sendMessage(mm.deserialize(prefix + "<#FF6B6B>ᴊᴜᴍʟᴀʜ ʜᴀʀᴜꜱ ʙᴇʀᴜᴘᴀ ᴀɴɢᴋᴀ."));
+                        return true;
+                    }
+                }
+                ItemStack given = createAdminRewardItem(rewardId, target, amount);
+                if (given == null) {
+                    sender.sendMessage(mm.deserialize(prefix + "<#FF6B6B>ɪᴅ ɪᴛᴇᴍ <#FFD166>" + rewardId + " <#FF6B6B>ᴛɪᴅᴀᴋ ᴅɪᴛᴇᴍᴜᴋᴀɴ ᴅɪ config.yml."));
+                    return true;
+                }
+                Map<Integer, ItemStack> leftover = target.getInventory().addItem(given);
+                for (ItemStack rem : leftover.values()) {
+                    target.getWorld().dropItemNaturally(target.getLocation(), rem);
+                }
+                sender.sendMessage(mm.deserialize(prefix + "<#7AE582>ʙᴇʀʜᴀꜱɪʟ ᴍᴇᴍʙᴇʀɪᴋᴀɴ <#FFD166>" + given.getAmount() + "x " + rewardId + " <#7AE582>ᴋᴇ <#FFFFFF>" + target.getName() + "<#7AE582>."));
+                if (!sender.equals(target)) {
+                    target.sendMessage(mm.deserialize(prefix + "<#7AE582>ᴋᴀᴍᴜ ᴍᴇɴᴇʀɪᴍᴀ <#FFD166>" + given.getAmount() + "x " + rewardId + " <#7AE582>ᴅᴀʀɪ ᴀᴅᴍɪɴ!"));
+                }
+            }
             case "resetunique" -> {
                 dataConfig.set("unique_1of1.claimed", false);
                 dataConfig.set("unique_1of1.finder_uuid", null);
@@ -905,9 +939,45 @@ public final class JavrockWinterHunt extends JavaPlugin implements Listener, Com
                 saveDataFile();
                 sender.sendMessage(mm.deserialize(prefix + getConfig().getString("messages.admin-unique-reset", "")));
             }
-            default -> sender.sendMessage(mm.deserialize(prefix + "<#FFD166>/winterhunt <shop|stats|unique|spawn|clear|resetunique|reload>"));
+            default -> sender.sendMessage(mm.deserialize(prefix + "<#FFD166>/winterhunt <shop|stats|unique|give|spawn|clear|resetunique|reload>"));
         }
         return true;
+    }
+
+    private ItemStack createAdminRewardItem(String rewardId, Player owner, int amount) {
+        ConfigurationSection uSec = getConfig().getConfigurationSection("one-of-one-unique");
+        if (uSec != null && rewardId.equalsIgnoreCase(uSec.getString("reward-id", "heart_of_eternal_winter"))) {
+            String today = LocalDate.now().toString();
+            Material mat = Material.matchMaterial(uSec.getString("material", "END_CRYSTAL"));
+            if (mat == null) mat = Material.END_CRYSTAL;
+
+            ItemStack uniqueItem = new ItemStack(mat, 1);
+            ItemMeta meta = uniqueItem.getItemMeta();
+            if (meta != null) {
+                meta.displayName(mm.deserialize(uSec.getString("name", "<gold>Heart of Eternal Winter [1/1]")));
+                List<Component> lore = new ArrayList<>();
+                for (String line : uSec.getStringList("lore")) {
+                    lore.add(mm.deserialize(line
+                            .replace("%finder%", owner.getName())
+                            .replace("%date%", today)));
+                }
+                meta.lore(lore);
+                if (uSec.contains("custom-model-data")) {
+                    meta.setCustomModelData(uSec.getInt("custom-model-data"));
+                }
+                if (uSec.getBoolean("glow", true)) {
+                    meta.addEnchant(Enchantment.UNBREAKING, 1, true);
+                    meta.addItemFlags(ItemFlag.HIDE_ENCHANTS);
+                }
+                meta.getPersistentDataContainer().set(rewardIdKey, PersistentDataType.STRING, uSec.getString("reward-id", "heart_of_eternal_winter"));
+                meta.getPersistentDataContainer().set(uniqueSerialKey, PersistentDataType.STRING, "1-OF-1-GLOBAL");
+                meta.getPersistentDataContainer().set(soulboundKey, PersistentDataType.BYTE, (byte) 1);
+                meta.getPersistentDataContainer().set(ownerUuidKey, PersistentDataType.STRING, owner.getUniqueId().toString());
+                uniqueItem.setItemMeta(meta);
+            }
+            return uniqueItem;
+        }
+        return buildRewardItem(rewardId, owner, amount);
     }
 
     @Override
@@ -915,9 +985,30 @@ public final class JavrockWinterHunt extends JavaPlugin implements Listener, Com
         if (args.length == 1) {
             List<String> subs = new ArrayList<>(List.of("shop", "stats", "unique"));
             if (sender.hasPermission("winterhunt.admin")) {
-                subs.addAll(List.of("spawn", "clear", "resetunique", "reload"));
+                subs.addAll(List.of("give", "spawn", "clear", "resetunique", "reload"));
             }
-            return subs;
+            return subs.stream().filter(s -> s.startsWith(args[0].toLowerCase())).toList();
+        }
+        if (args.length == 2 && args[0].equalsIgnoreCase("give") && sender.hasPermission("winterhunt.admin")) {
+            return Bukkit.getOnlinePlayers().stream()
+                    .map(Player::getName)
+                    .filter(n -> n.toLowerCase().startsWith(args[1].toLowerCase()))
+                    .toList();
+        }
+        if (args.length == 3 && args[0].equalsIgnoreCase("give") && sender.hasPermission("winterhunt.admin")) {
+            List<String> ids = new ArrayList<>();
+            ConfigurationSection rewardsSec = getConfig().getConfigurationSection("rewards");
+            if (rewardsSec != null) {
+                ids.addAll(rewardsSec.getKeys(false));
+            }
+            ConfigurationSection uSec = getConfig().getConfigurationSection("one-of-one-unique");
+            if (uSec != null) {
+                ids.add(uSec.getString("reward-id", "heart_of_eternal_winter"));
+            }
+            return ids.stream().filter(id -> id.toLowerCase().startsWith(args[2].toLowerCase())).toList();
+        }
+        if (args.length == 4 && args[0].equalsIgnoreCase("give") && sender.hasPermission("winterhunt.admin")) {
+            return List.of("1", "2", "5", "10");
         }
         return Collections.emptyList();
     }
